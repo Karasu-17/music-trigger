@@ -1,0 +1,14 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "设置窗口与歌词卡的权限",
+  "windows": ["settings", "card"],
+  "permissions": [
+    "core:default",
+    "core:window:allow-start-dragging",
+    "core:window:allow-hide",
+    "core:window:allow-outer-position",
+    "dialog:default",
+    "autostart:default"
+  ]
+}
