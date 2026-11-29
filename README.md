@@ -61,6 +61,10 @@ npm run build && cargo build --release --features tauri/custom-protocol
 - 应用图标由 AI 生成（即梦 AI）
 - 宣传片素材参考个人剪辑工程，成片中的演示歌曲版权归原作者
 
+## 🗺 Roadmap
+
+- 三角洲行动适配：已调研并暂停（无官方数据接口；屏幕识别路线已设计并归档于 [ADR-0003](docs/adr/0003-delta-force-adaptation-paused.md)，待可用数据源后恢复）
+
 ## 📄 许可
 
 [MIT](LICENSE)
