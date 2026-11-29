@@ -19,7 +19,11 @@
 
 ## 🎬 演示
 
-演示视频（39s，1080p）见本仓库 Release；分镜预览见 [docs/storyboard-preview.png](docs/storyboard-preview.png)。
+<p align="center">
+  <img src="docs/settings-ui.png" width="720" alt="设置界面" />
+</p>
+
+*分镜预览见 [docs/storyboard-preview.png](docs/storyboard-preview.png)。*
 
 演示歌曲：AIZO（King Gnu）/《雨爱》，版权归原作者，仅作功能演示。
 

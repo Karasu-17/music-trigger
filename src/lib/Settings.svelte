@@ -197,6 +197,7 @@
                 }));
               }}
             >
+              <svg viewBox="0 0 10 14" width="10" height="14" aria-hidden="true">
                 {#each [[2.5, 2], [7.5, 2], [2.5, 7], [7.5, 7], [2.5, 12], [7.5, 12]] as dot}
                   <circle cx={dot[0]} cy={dot[1]} r="1.4" fill="currentColor" />
                 {/each}
